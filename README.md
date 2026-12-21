@@ -37,6 +37,14 @@ A full-stack Persian platform that combines an **AI school (LMS)**, **AI club**,
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 
+## More projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Skill Academy Platform](https://github.com/amiralimajani/skill-academy-platform) | Online academy: courses, shop, wallet, certificates and student/instructor/admin panels | React · Vite · FastAPI · SQLite |
+| [Amlak Estate CRM](https://github.com/amiralimajani/amlak-estate-crm) | Real-estate platform and CRM: property files, lead pipeline, agent onboarding, customer panel | Next.js 15 · FastAPI · PostgreSQL |
+| [MR.AI Personal Site](https://github.com/amiralimajani/mr-ai-personal-site) | The studio website: services, portfolio, packages and contact | HTML · CSS · JavaScript |
+
 ## Tech stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -74,6 +82,8 @@ A full-stack Persian platform that combines an **AI school (LMS)**, **AI club**,
 بنیان‌گذار و مدیر ارشد **MR.AI**؛ استودیو و آکادمی هوش مصنوعی برای ساخت تیزرهای مفهومی، تصویرسازی تجاری و کمپین‌های تبلیغاتی. مدرس ابزارهای هوش مصنوعی و سازنده پلتفرم‌های کامل وب.
 
 **پروژه شاخص:** [پلتفرم جامع راویار](https://github.com/amiralimajani/raviyar-platform) — مدرسه هوش مصنوعی، کلاب، فروشگاه و CRM پروژه‌ها با Next.js و FastAPI.
+
+**پروژه‌های دیگر:** [آکادمی مهارت](https://github.com/amiralimajani/skill-academy-platform) — پلتفرم آموزش آنلاین با React و FastAPI؛ [سامانه املاک](https://github.com/amiralimajani/amlak-estate-crm) — CRM املاک با Next.js و PostgreSQL؛ [سایت شخصی MR.AI](https://github.com/amiralimajani/mr-ai-personal-site).
 
 </div>
 
