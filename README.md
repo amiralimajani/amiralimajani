@@ -10,6 +10,8 @@
 
 </div>
 
+---
+
 ## About me
 
 - **Founder and lead of [MR.AI](https://amiralimajani.ir)** — an AI content studio and academy. We make cinematic AI video ads, commercial visual content and ad campaigns for brands.
@@ -22,22 +24,22 @@
 | Area | Work |
 | --- | --- |
 | AI content direction | Concept, script and direction of AI video ads with stable characters |
-| Visual production | Commercial imagery, campaign visuals, social media content |
+| Visual production | Commercial imagery, campaign visuals and social media content |
 | AI education | Workshops, courses and mentoring for teams and individuals |
 | Product engineering | Full-stack platforms with Next.js, FastAPI, PostgreSQL and Docker |
 
-## Featured project
+## Featured projects
 
 ### [RaviYar Platform](https://github.com/amiralimajani/raviyar-platform) · پلتفرم جامع راویار
 
-A full-stack Persian platform that combines an **AI school (LMS)**, **AI club**, **shop** and **project CRM** in one codebase. It has protected course video, graded quizzes and certificates, wallet and online payments with server-side verification, a 13-state project workflow with per-project chat, a support desk, an affiliate program and a full admin panel.
+A full-stack Persian platform that combines an **AI school (LMS)**, **AI club**, **shop** and **project CRM** in one codebase. Protected course videos, graded quizzes and certificates, a wallet with server-side payment verification, a 13-state project workflow with per-project chat, a support desk, an affiliate program and a full admin panel.
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=nextdotjs&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://github.com/amiralimajani/raviyar-platform)
 
-## More projects
+### More projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -75,15 +77,21 @@ A full-stack Persian platform that combines an **AI school (LMS)**, **AI club**,
 - Instagram: [@mr.ai_amirali](https://instagram.com/mr.ai_amirali)
 - Open an issue on any repository for work on a project.
 
+---
+
 <div dir="rtl">
 
-### درباره من
+## درباره من
 
 بنیان‌گذار و مدیر ارشد **MR.AI**؛ استودیو و آکادمی هوش مصنوعی برای ساخت تیزرهای مفهومی، تصویرسازی تجاری و کمپین‌های تبلیغاتی. مدرس ابزارهای هوش مصنوعی و سازنده پلتفرم‌های کامل وب.
 
 **پروژه شاخص:** [پلتفرم جامع راویار](https://github.com/amiralimajani/raviyar-platform) — مدرسه هوش مصنوعی، کلاب، فروشگاه و CRM پروژه‌ها با Next.js و FastAPI.
 
-**پروژه‌های دیگر:** [آکادمی مهارت](https://github.com/amiralimajani/skill-academy-platform) — پلتفرم آموزش آنلاین با React و FastAPI؛ [سامانه املاک](https://github.com/amiralimajani/amlak-estate-crm) — CRM املاک با Next.js و PostgreSQL؛ [سایت شخصی MR.AI](https://github.com/amiralimajani/mr-ai-personal-site).
+**پروژه‌های دیگر:**
+
+- [آکادمی مهارت](https://github.com/amiralimajani/skill-academy-platform) — پلتفرم آموزش آنلاین با React و FastAPI
+- [سامانه املاک](https://github.com/amiralimajani/amlak-estate-crm) — CRM املاک با Next.js و PostgreSQL
+- [سایت شخصی MR.AI](https://github.com/amiralimajani/mr-ai-personal-site) — وب‌سایت استودیو با HTML، CSS و JavaScript
 
 </div>
 
